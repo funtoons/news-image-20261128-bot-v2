@@ -963,18 +963,15 @@ def build():
         by = 430 + row * (sh_ + 6)
         cv.rect(bx, by, sw_, sh_, (255, 255, 255))
         cv.rect(bx, by, sw_, 1, REGION[region])
-        draw_scene(cv, idx, bx + 1, by + 1, sw_ - 2, 30, serif_b)
-        ty = by + 33
-        cv.text(bx + 6, ty, truncate_to(kicker, sans_b, 9, sw_ - 12),
-                sans_b, 9, REGION[region])
-        ty += 12
-        for ln in wrap_text(head, serif_b, 12, sw_ - 12)[:2]:
-            cv.text(bx + 6, ty, ln, serif_b, 12, INK)
-            ty += 14
-        for ln in wrap_text(summ, sans, 10, sw_ - 12)[:1]:
-            cv.text(bx + 6, ty, ln, sans, 10, INK)
-            ty += 11
-        draw_source_line(cv, bx + 6, by + sh_ - 14, src, badge, sans, 8,
+        draw_scene(cv, idx, bx + 1, by + 1, sw_ - 2, 38, serif_b)
+        ty = by + 41
+        cv.text(bx + 6, ty, truncate_to(kicker, sans_b, 10, sw_ - 12),
+                sans_b, 10, REGION[region])
+        ty += 13
+        for ln in wrap_text(head, serif_b, 13, sw_ - 12)[:2]:
+            cv.text(bx + 6, ty, ln, serif_b, 13, INK)
+            ty += 15
+        draw_source_line(cv, bx + 6, by + sh_ - 15, src, badge, sans, 9,
                          sw_ - 12)
 
     # ---- map (left) + ALSO ON (right)
